@@ -1,0 +1,90 @@
+body{
+     font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    image-rendering: auto;
+    
+    background-color: rgb(213, 214, 252);
+    justify-content: space-between;
+    display: flexbox;
+
+}
+img{
+    align-items: center;
+    height: 400px; 
+    right: 350px; 
+ 
+
+}
+h1{
+    
+    text-align: center;
+    animation: alternate;
+
+}
+
+
+button{
+    text-align: center;
+    padding-block-end: 10px;
+    justify-content: space-between;
+    margin: 10px;
+    background: transparent
+    
+    
+}
+.cadeira{
+    margin-left: auto;
+    margin: 2px;
+}
+a{
+    right: 100%;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px; 
+}
+li,h2{
+    text-align: center;
+    padding-block-end: 60px;
+}
+.conteiner{ 
+    font: 100;
+   display: flex;
+    align-items: center;
+    gap: 10px;
+
+
+}
+.conteiner img{
+    height: 400px; 
+    right: 350px; 
+    
+}
+p{
+    font-size: 35px;
+}
+.conteiner1{
+    font: 100;
+   display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+.conteiner1 img{
+    height: 400px; 
+    right: 350px
+}
+.conteiner2{
+     font: 100;
+   display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+.conteiner2 img{
+     height: 400px; 
+    right: 350px
+
+}
